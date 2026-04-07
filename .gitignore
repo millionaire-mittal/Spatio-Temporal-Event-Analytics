@@ -1,0 +1,8 @@
+.vscode/
+build/
+*.exe
+*.out
+*.o
+*.csv
+__pycache__/
+*.pyc
